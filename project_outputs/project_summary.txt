@@ -1,0 +1,16 @@
+NYC Shootings Cluster Analysis — Project Summary
+Records in cleaned dataset: 27,312
+Records used for clustering: 27,302
+Features used: hour, day_of_week, month, lat_grid, lon_grid
+Working model: K-Means (k=8)
+Number of K-Means clusters: 8
+K-Means silhouette score: 0.225
+K-Means Davies–Bouldin index: 1.328
+
+Interpretation and limitations:
+- Clusters summarize similarity in the selected time and coarse geographic features.
+- Unsupervised metrics are not classification accuracy.
+- Findings are descriptive and do not establish causation.
+- Demographic characteristics were not used to create clusters.
+- Geographic outputs are aggregated and thresholded for privacy.
+- Recommendations should focus on equitable, community-informed prevention and services.
